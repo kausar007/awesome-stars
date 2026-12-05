@@ -512,7 +512,7 @@
 
 - [Erehr/curio](https://github.com/Erehr/curio) - A local-first digital asset manager for Windows, Linux and macOS. Organize images, video, audio, documents, books, fonts, 3D models, archives, code and web links while your files stay where you expect
 - [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
-- [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut & Edits alternative.
+- [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative.
 - [zensical/zensical](https://github.com/zensical/zensical) - A modern static site generator by the Material for MkDocs team
 - [denisidoro/navi](https://github.com/denisidoro/navi) - An interactive cheatsheet tool for the command-line
 - [Marekkon5/onetagger](https://github.com/Marekkon5/onetagger) - Music tagger for Windows, MacOS and Linux with Beatport, Discogs, Musicbrainz, Spotify, Traxsource and many other platforms support.
