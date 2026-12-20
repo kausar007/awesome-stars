@@ -1503,7 +1503,7 @@
 
 - [OpenHikmah/openhikmah-web](https://github.com/OpenHikmah/openhikmah-web) - An AI-powered Quran knowledge graph — place verses on a canvas and discover thematic, linguistic, and theological connections.
 - [sujjeee/chill-guy](https://github.com/sujjeee/chill-guy) - Chill Guy Meme Generator
-- [viclafouch/meme-studio](https://github.com/viclafouch/meme-studio) - 📌 A complete and fast website building in Next.js for creating and sharing "internet memes"
+- [viclafouch/meme-studio](https://github.com/viclafouch/meme-studio) - A complete and fast website built with Next.js for creating and sharing "internet memes"
 - [AykutSarac/jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) - ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.
 - [kanbn/kan](https://github.com/kanbn/kan) - The open source Trello alternative.
 - [apitable/apitable](https://github.com/apitable/apitable) - 🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives.
@@ -1616,7 +1616,6 @@
 
 ## others 
 
-- [Sadsnake1/libri](https://github.com/Sadsnake1/libri) - Books & Audiobooks for Android
 - [martinkoutecky/tine](https://github.com/martinkoutecky/tine) - 
 - [Neuroxcx1/Odinote](https://github.com/Neuroxcx1/Odinote) - Free Project Manager App
 - [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
@@ -2024,7 +2023,7 @@
 
 ## reactjs 
 
-- [viclafouch/meme-studio](https://github.com/viclafouch/meme-studio) - 📌 A complete and fast website building in Next.js for creating and sharing "internet memes"
+- [viclafouch/meme-studio](https://github.com/viclafouch/meme-studio) - A complete and fast website built with Next.js for creating and sharing "internet memes"
 - [chrisvel/tududi](https://github.com/chrisvel/tududi) - A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or hosted.
 - [shirEinav/Tripper](https://github.com/shirEinav/Tripper) - Interactive scratch map that allows users to track their travels
 - [evroon/bracket](https://github.com/evroon/bracket) - Selfhosted tournament system
