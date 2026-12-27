@@ -17,6 +17,7 @@
 - [algorithms](#algorithms)
 - [analytics](#analytics)
 - [android](#android)
+- [android-app](#android-app)
 - [angular](#angular)
 - [animation](#animation)
 - [ansible](#ansible)
@@ -357,6 +358,10 @@
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 - [appwrite/appwrite](https://github.com/appwrite/appwrite) - The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
 - [laurent22/joplin](https://github.com/laurent22/joplin) - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
+
+## android-app 
+
+- [Erehr/curio](https://github.com/Erehr/curio) - A local-first digital asset manager for Windows, Linux, macOS, Android + Docker self hosted and web access. Organize images, video, audio, documents, books, fonts, 3D models, archives, code and web li
 
 ## angular 
 
@@ -1628,7 +1633,7 @@
 - [RobXYZ/viofosync](https://github.com/RobXYZ/viofosync) - Self-hosted web app for automatically downloading, browsing, editing and exporting recordings from a Viofo dashcam over Wi-Fi.
 - [TypeType-Video/TypeType](https://github.com/TypeType-Video/TypeType) - Privacy-respecting video platform to watch Youtube, BiliBili and NicoNico
 - [BElluu/BetterStatusPage](https://github.com/BElluu/BetterStatusPage) - A self-hosted status page that doesn't make you cry.
-- [Runeicons/runeicons](https://github.com/Runeicons/runeicons) - Open-source icon library: 350+ icons in 900+ variants across five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and packages for React, Vue, Svelte, Astro, R
+- [Runeicons/runeicons](https://github.com/Runeicons/runeicons) - An open-source icon library with five distinct styles, a built-in SVG editor, and brand logos.
 - [dedicatedcode/reitti](https://github.com/dedicatedcode/reitti) - Reitti is a comprehensive personal location tracking and analysis application that helps you understand your movement patterns and significant places. The name "Reitti" comes from Finnish, meaning "ro
 - [Ivan-Malinovski/calino](https://github.com/Ivan-Malinovski/calino) - A beautiful CalDAV client for the web
 - [perminder-klair/subwave](https://github.com/perminder-klair/subwave) - Personal internet radio: Agentic AI DJ
@@ -2095,6 +2100,7 @@
 
 ## self-hosted 
 
+- [Erehr/curio](https://github.com/Erehr/curio) - A local-first digital asset manager for Windows, Linux, macOS, Android + Docker self hosted and web access. Organize images, video, audio, documents, books, fonts, 3D models, archives, code and web li
 - [maciekzygmunt/excaliself](https://github.com/maciekzygmunt/excaliself) - Your team's whiteboard, on your server. Self-hosted Excalidraw with accounts, folders, and search.
 - [dmellok/tesserae](https://github.com/dmellok/tesserae) - Self-hosted dashboards for e-ink and LCD screens. Compose in a browser; render on the server or draw natively on the device. Since May 2026.
 - [alexta69/metube](https://github.com/alexta69/metube) - Self-hosted video downloader for YouTube and other sites (web UI for yt-dlp)
