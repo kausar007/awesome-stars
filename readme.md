@@ -329,7 +329,7 @@
 - [Darkrock-Studios/hammer-editor](https://github.com/Darkrock-Studios/hammer-editor) - A simple tool for building stories.
 - [Generator/Awesome-Android-TV-FOSS-Apps](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) - A curated list of FOSS Android TV apps
 - [curbox-app/curbox-android](https://github.com/curbox-app/curbox-android) - Free Open Source App & Website Blocker
-- [bikram-agarwal/ObtainX](https://github.com/bikram-agarwal/ObtainX) - Get Android app updates straight from the source. And install it any way you want.
+- [bikram-agarwal/ObtainX](https://github.com/bikram-agarwal/ObtainX) - Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over ho
 - [ZhFahim/anchor](https://github.com/ZhFahim/anchor) - Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.
 - [everettjf/ScriptWidget](https://github.com/everettjf/ScriptWidget) - Write native widgets for iPhone, iPad, Mac and Android in JavaScript and JSX. Open source, with a browser studio, templates and AI.
 - [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) - An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.
